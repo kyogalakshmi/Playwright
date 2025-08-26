@@ -81,6 +81,6 @@ for(const data of dataset)
 //    const orderIdDetails = await page.locator(".col-text").textContent();
 //    expect(orderId.includes(orderIdDetails)).toBeTruthy();
  
-});
+},3000);
 }
 
